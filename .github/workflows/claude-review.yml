@@ -1,6 +1,6 @@
 name: Claude review
 
-# AI review of every PR, from the central workflow in wealthica/claude-review
+# AI review of every PR, from the workflow in wealthica/claude-review-public
 # (rules, labels, merge gate and setup are documented there). This file does
 # not need to change; this repository's own review rules are in REVIEW.md.
 on:
@@ -9,7 +9,7 @@ on:
 
 jobs:
   review:
-    uses: wealthica/claude-review/.github/workflows/claude-review.yml@main
+    uses: wealthica/claude-review-public/.github/workflows/claude-review.yml@main
     permissions:
       contents: read
       pull-requests: write
